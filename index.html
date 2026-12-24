@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080808">
-  <meta name="description" content="Descarga Tienda Nápoles Offline para Windows. Tu operación continúa incluso cuando la conexión se interrumpe.">
-  <title>Tienda Nápoles Offline · Descarga para Windows</title>
+  <meta name="description" content="Descarga Tienda Nápoles Local para Windows. Tu operación continúa incluso cuando la conexión se interrumpe.">
+  <title>Tienda Nápoles Local · Descarga para Windows</title>
   <link rel="icon" href="./tienda-napoles.ico" sizes="any">
   <link rel="stylesheet" href="./style.css">
   <script src="./main.js" defer></script>
@@ -17,13 +17,18 @@
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Tienda Nápoles, volver al inicio">
         <span class="brand-mark"><img src="./tienda-napoles.ico" width="38" height="38" alt=""></span>
-        <span class="brand-text">TIENDA <strong>NÁPOLES</strong><small>OFFLINE EDITION</small></span>
+        <span class="brand-text">TIENDA <strong>NÁPOLES</strong><small>LOCAL EDITION</small></span>
       </a>
       <nav class="desktop-nav" aria-label="Navegación principal">
         <a href="#experiencia">La experiencia</a>
         <a href="#instalacion">Instalación</a>
       </nav>
-      <a class="header-download" href="#descarga" data-download aria-label="Descargar la última versión de Tienda Nápoles Offline para Windows">
+      <a class="header-download" href="#descarga" data-download-local aria-label="Descargar Tienda Nápoles Local para Windows">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
+        Descargar local
+        <span aria-hidden="true">â†—</span>
+      </a>
+      <a class="header-download" href="#descarga" data-download hidden aria-label="Descargar la última versión de Tienda Nápoles Local para Windows">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
         Descargar
         <span aria-hidden="true">↗</span>
@@ -38,16 +43,21 @@
         <div class="hero-copy reveal">
           <span class="eyebrow"><span class="eyebrow-line"></span> LA OPERACIÓN NO SE DETIENE</span>
           <h1 id="hero-title">Tu negocio<br><span class="serif">no espera</span><span class="period">.</span></h1>
-          <p class="hero-description">Una experiencia de escritorio para Tienda Nápoles. Trabaja con mesas, inventario, movimientos y ventas, incluso si la conexión se interrumpe.</p>
+          <p class="hero-description">Una aplicación nativa para Windows. Mesas, caja, inventario, movimientos y ventas se guardan localmente en este equipo.</p>
           <div class="hero-actions">
-            <a class="neon-button" href="#descarga" data-download aria-label="Descargar la última versión de Tienda Nápoles Offline para Windows">
+            <a class="neon-button" href="#descarga" data-download-local aria-label="Descargar Tienda Nápoles Local para Windows">
+              <svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
+              <span>Descargar versión local</span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="neon-button" href="#descarga" data-download hidden aria-label="Descargar la última versión de Tienda Nápoles Local para Windows">
               <svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
               <span>Descargar para Windows</span>
               <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
             <a class="text-link" href="#instalacion">Cómo instalarlo <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="download-meta" aria-live="polite"><span class="status-dot"></span> <span data-download-version>CONSULTANDO VERSIÓN</span> <span class="meta-divider"></span> INSTALADOR PARA WINDOWS <span class="meta-divider"></span> <span data-download-size>—</span></div>
+          <div class="download-meta" aria-live="polite"><span class="status-dot"></span> <span data-download-version>CONSULTANDO VERSIÓN LOCAL</span> <span class="meta-divider"></span> INSTALADOR NATIVO PARA WINDOWS <span class="meta-divider"></span> <span data-download-size>—</span></div>
         </div>
 
         <div class="hero-art reveal" aria-hidden="true">
@@ -75,14 +85,14 @@
             <span class="feature-number">01</span>
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 16h6l3-7 5 14 3-7h7"/><circle cx="16" cy="16" r="13"/></svg></div>
             <h3>Siempre en movimiento</h3>
-            <p>Continúa trabajando si falla internet. La actividad local queda disponible para sincronizarse cuando regresa la conexión.</p>
+            <p>El inventario, las cuentas, los movimientos y las ventas se guardan de forma local en este equipo.</p>
             <span class="card-rule"></span>
           </article>
           <article class="feature-card reveal">
             <span class="feature-number">02</span>
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M26 11a11 11 0 0 0-19-3L4 11m0-7v7h7M6 21a11 11 0 0 0 19 3l3-3m0 7v-7h-7"/></svg></div>
             <h3>Conectado cuando puede</h3>
-            <p>Con internet, el offline se conecta al mismo backend y refleja los cambios de tu operación.</p>
+            <p>El inicio de sesión y las solicitudes nuevas que envían los clientes siguen conectados al sistema actual.</p>
             <span class="card-rule"></span>
           </article>
           <article class="feature-card reveal">
@@ -113,22 +123,28 @@
 
     <section class="final-cta" id="descarga" aria-labelledby="download-title">
       <div class="container final-inner reveal">
+
         <span class="section-kicker">03 / EMPIEZA AQUÍ</span>
         <h2 id="download-title">Todo listo para<br><span class="serif">seguir adelante.</span></h2>
-        <p>Descarga Tienda Nápoles Offline e instala la experiencia de escritorio.</p>
-        <a class="neon-button neon-button-light" href="#descarga" data-download aria-label="Descargar la última versión de Tienda Nápoles Offline para Windows">
+        <p>Descarga Tienda Nápoles Local e instala la experiencia de escritorio.</p>
+        <a class="neon-button neon-button-light" href="#descarga" data-download-local aria-label="Descargar Tienda Nápoles Local para Windows">
+          <svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
+          <span>Descargar versión local</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="neon-button neon-button-light" href="#descarga" data-download hidden aria-label="Descargar la última versión de Tienda Nápoles Local para Windows">
           <svg class="windows-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 3.25 10.8 2v9.2H2zm10.3-1.46L22 0v11.2h-9.7zM2 12.7h8.8V22L2 20.75zm10.3 0H22V24l-9.7-1.75z"/></svg>
           <span>Descargar para Windows</span>
           <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <small data-download-summary aria-live="polite">Consultando versión · Instalador para Windows · Descarga directa</small>
+        <small data-download-summary aria-live="polite">Consultando versión local · Instalador nativo para Windows · Descarga directa</small>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="#inicio" aria-label="Volver al inicio de Tienda Nápoles"><span class="brand-mark"><img src="./tienda-napoles.ico" width="34" height="34" alt=""></span><span class="brand-text">TIENDA <strong>NÁPOLES</strong><small>OFFLINE EDITION</small></span></a>
+      <a class="brand footer-brand" href="#inicio" aria-label="Volver al inicio de Tienda Nápoles"><span class="brand-mark"><img src="./tienda-napoles.ico" width="34" height="34" alt=""></span><span class="brand-text">TIENDA <strong>NÁPOLES</strong><small>LOCAL EDITION</small></span></a>
       <span>© <span id="year">2026</span> Tienda Nápoles. Diseñado para no detenerse.</span>
       <a href="#inicio">Volver arriba ↑</a>
     </div>

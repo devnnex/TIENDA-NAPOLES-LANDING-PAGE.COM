@@ -16,6 +16,7 @@
 }
 
 * { box-sizing: border-box; }
+[data-download][hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; background: var(--black); color: var(--white); -webkit-font-smoothing: antialiased; }
 body, button, a { -webkit-tap-highlight-color: transparent; }
