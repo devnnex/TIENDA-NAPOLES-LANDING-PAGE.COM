@@ -1,7 +1,15 @@
-# Tienda Nápoles Local · descarga para Windows
+# Tienda Nápoles · Landing de descarga
 
-Página estática de descarga de la aplicación nativa para Windows. El botón consulta la última release pública del repositorio `TIENDA-NAPOLES-SOFTWARE-LOCAL.COM` y descarga el archivo `.exe` sin abrir el repositorio.
+Página estática en HTML, CSS y JavaScript. Los botones de Windows consultan la
+última versión publicada del repositorio offline y descargan directamente su
+instalador `.exe`; no abren la página del repositorio. La versión y el tamaño
+mostrados también se obtienen de esa publicación.
 
-El artefacto publicado sigue el formato `Tienda-Napoles-Local-Setup-X.Y.Z.exe`. La versión y el tamaño se verifican desde la release actual. La descarga se detiene con un mensaje visible si GitHub no puede confirmar el archivo.
+Para publicar una versión nueva, sube el instalador como archivo de una nueva
+release estable del repositorio offline. El archivo debe llamarse
+`Tienda-Napoles-Offline-Setup-X.Y.Z.exe`. La landing lo detectará sin cambiar
+sus enlaces. Si GitHub no permite verificar la última release, la descarga se
+detiene con un mensaje visible en vez de entregar un instalador anterior.
 
-La descarga anterior de Nápoles Offline está oculta temporalmente. El instalador local requiere Microsoft Edge WebView2 Runtime y conserva los datos locales durante la desinstalación.
+El instalador actual no tiene firma digital. Por eso la página advierte que
+Windows puede mostrar una alerta de seguridad durante la instalación.
